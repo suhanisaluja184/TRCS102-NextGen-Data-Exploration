@@ -247,4 +247,78 @@ Wrapping up the foundational course with **MediVitals AI Pro** brought together 
 ---
  
 
+
+---
+
+# Weekly Progress Report – Week 4
+
+**Week:** 4  
+**Duration:** 21/07/2026 – 27/07/2026  
+**Focus Area:** Machine Learning and EDA Integration
+
+## 1. Weekly Objectives
+
+- Understand the integration of EDA techniques with Machine Learning.
+- Learn feature selection techniques.
+- Understand the importance of selecting relevant features.
+- Explore the fundamentals of hyperparameter tuning.
+- Understand the concept of machine learning pipelines.
+- Learn basic model interpretation techniques.
+- Apply the concepts learned during the previous weeks to a practical project.
+
+## 2. Work Completed
+
+During the fourth week of training, the focus was on connecting data exploration and preprocessing techniques with machine learning workflows.
+
+The following concepts were covered:
+
+- Studied the importance of feature selection in machine learning.
+- Understood how relevant features help improve model performance.
+- Explored basic hyperparameter tuning techniques.
+- Learned the difference between model parameters and hyperparameters.
+- Understood the concept and purpose of machine learning pipelines.
+- Studied how different stages of data preprocessing and model training can be combined.
+- Explored basic model interpretation techniques.
+- Understood how EDA, feature engineering and machine learning work together in a complete workflow.
+
+## 3. Practical Work and Resources
+
+- Explored feature selection as part of model preparation.
+- Studied the process of improving model performance through hyperparameter tuning.
+- Understood the structure and working of machine learning pipelines.
+- Explored ways to interpret machine learning model outputs.
+- Connected data cleaning, EDA and feature engineering concepts with machine learning workflows.
+- Referred to trainer-provided learning materials and practical notebooks.
+
+## 4. Challenges Faced
+
+- Understanding how to select the most relevant features from a dataset.
+- Identifying suitable hyperparameters for machine learning models.
+- Understanding the sequence of operations within an ML pipeline.
+- Interpreting model outputs and understanding the factors influencing predictions.
+- Connecting individual data exploration techniques into a complete machine learning workflow.
+
+## 5. Learning Outcomes
+
+By the end of Week 4, I developed an understanding of how data exploration and machine learning techniques can be integrated into a complete workflow. I learned the importance of feature selection, hyperparameter tuning, machine learning pipelines and model interpretation in developing effective predictive models.
+
+## 6. Weekly Progress Summary
+
+| Parameter | Status |
+|---|---|
+| EDA and ML Integration | Covered |
+| Feature Selection | Covered |
+| Hyperparameter Tuning | Introduced |
+| Machine Learning Pipelines | Covered |
+| Model Interpretation | Introduced |
+| Complete ML Workflow | Studied |
+| Minor Project Integration | Refer to project documentation |
+
+**Overall Progress:** Completed the foundational four-week course structure and developed an understanding of the complete data exploration and machine learning workflow.
+
+**Next Step:** Apply the concepts learned during training to the minor project and complete the project implementation and documentation.
+
+---
+
 [Back to Diary Home](README.md)
+
