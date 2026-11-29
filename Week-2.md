@@ -359,6 +359,82 @@ This was a nice contrast to the manual EDA from earlier in the week - seeing a f
  
 ---
 
+
+
+---
+
+# Weekly Progress Report – Week 2
+
+**Week:** 2  
+**Duration:** 07/07/2026 – 13/07/2026  
+**Focus Area:** Advanced Data Exploration
+
+## 1. Weekly Objectives
+
+- Understand the fundamentals of Feature Engineering.
+- Learn different techniques for creating and transforming features.
+- Understand feature scaling and encoding techniques.
+- Develop an intuitive understanding of Principal Component Analysis (PCA).
+- Learn techniques for handling imbalanced datasets.
+- Understand pattern detection and anomaly identification.
+- Explore automated Exploratory Data Analysis (Auto-EDA) tools.
+
+## 2. Work Completed
+
+During the second week of training, the focus shifted towards advanced data exploration and preparing datasets for machine learning.
+
+The following concepts and techniques were covered:
+
+- Learned Feature Engineering and its importance in improving machine learning model performance.
+- Explored feature creation using existing dataset columns.
+- Practised feature transformation techniques, including logarithmic transformation.
+- Applied StandardScaler and MinMaxScaler for feature scaling.
+- Understood encoding and binning techniques for data preprocessing.
+- Explored the basic concept and purpose of Principal Component Analysis (PCA).
+- Studied techniques for handling imbalanced datasets.
+- Learned about pattern detection and anomaly identification.
+- Explored automated EDA tools for analysing datasets.
+
+## 3. Practical Work and Resources
+
+- Practised feature creation using Python and Pandas.
+- Created new features such as Work_Performance, Savings_Stability and Learning_Effectiveness.
+- Applied logarithmic transformation to the Family_Income column.
+- Compared data distributions before and after transformation using histograms.
+- Practised feature scaling using StandardScaler and MinMaxScaler.
+- Referred to trainer-provided Google Colab notebooks for practical implementation.
+
+## 4. Challenges Faced
+
+- Understanding when to apply different feature engineering techniques.
+- Selecting suitable transformation methods for skewed data.
+- Understanding the differences between StandardScaler and MinMaxScaler.
+- Understanding the purpose of dimensionality reduction and handling imbalanced datasets.
+
+## 5. Learning Outcomes
+
+By the end of Week 2, I developed a better understanding of advanced data preprocessing and feature engineering techniques. I learned how to create meaningful features, transform numerical data and apply scaling methods using Python. I also gained an introductory understanding of PCA, imbalanced data handling and anomaly detection.
+
+## 6. Weekly Progress Summary
+
+| Parameter | Status |
+|---|---|
+| Feature Engineering | Covered |
+| Feature Creation and Transformation | Practised |
+| Feature Scaling | Practised |
+| Encoding and Binning | Covered |
+| Principal Component Analysis (PCA) | Introduced |
+| Imbalanced Data Handling | Covered |
+| Pattern Detection and Anomaly Identification | Covered |
+| Auto-EDA Tools | Introduced |
+
+**Overall Progress:** Advanced data exploration and feature engineering concepts were studied with practical implementation using Python and Google Colab.
+
+**Next Week's Focus:** Machine Learning Essentials, including supervised learning, regression, classification and model evaluation techniques.
+
+---
+
 [Back to Diary Home](README.md)
+
 
 
