@@ -217,4 +217,78 @@ Comparing Linear, Ridge, and Lasso side-by-side in a summary dataframe clearly s
 ---
 
  
+
+---
+
+# Weekly Progress Report – Week 3
+
+**Week:** 3  
+**Duration:** 14/07/2026 – 20/07/2026  
+**Focus Area:** Machine Learning Essentials
+
+## 1. Weekly Objectives
+
+- Understand the fundamentals of Machine Learning.
+- Learn the difference between supervised and unsupervised learning.
+- Understand regression and classification techniques.
+- Explore different machine learning algorithms.
+- Learn model evaluation metrics.
+- Understand train-test splitting and cross-validation.
+- Develop an understanding of model performance and prediction.
+
+## 2. Work Completed
+
+During the third week of training, the focus shifted towards understanding the fundamentals of Machine Learning and its practical applications.
+
+The following concepts were covered:
+
+- Studied the basic concepts and applications of Machine Learning.
+- Understood supervised learning and its major categories.
+- Explored regression techniques for predicting continuous values.
+- Studied classification techniques for predicting categorical outcomes.
+- Learned about different machine learning algorithms.
+- Understood the importance of splitting datasets into training and testing sets.
+- Explored cross-validation for evaluating model performance.
+- Studied evaluation metrics used to measure the performance of machine learning models.
+
+## 3. Practical Work and Resources
+
+- Explored machine learning concepts through practical examples.
+- Studied the process of preparing datasets for model training.
+- Understood how training and testing datasets are used.
+- Explored the application of regression and classification.
+- Referred to trainer-provided learning materials and practical notebooks.
+
+## 4. Challenges Faced
+
+- Understanding the differences between regression and classification.
+- Selecting suitable machine learning algorithms for different problems.
+- Understanding the purpose of training and testing datasets.
+- Interpreting different evaluation metrics.
+- Understanding how cross-validation helps in evaluating model performance.
+
+## 5. Learning Outcomes
+
+By the end of Week 3, I developed an understanding of supervised machine learning and its applications. I learned the basic concepts of regression and classification, along with the importance of train-test splitting, cross-validation and evaluation metrics in building reliable machine learning models.
+
+## 6. Weekly Progress Summary
+
+| Parameter | Status |
+|---|---|
+| Machine Learning Fundamentals | Covered |
+| Supervised Learning | Covered |
+| Regression | Covered |
+| Classification | Covered |
+| Machine Learning Algorithms | Studied |
+| Train-Test Split | Covered |
+| Cross-Validation | Covered |
+| Evaluation Metrics | Studied |
+
+**Overall Progress:** Developed a foundational understanding of supervised machine learning and model evaluation techniques.
+
+**Next Week's Focus:** Machine Learning and EDA Integration, including feature selection, hyperparameter tuning, ML pipelines and model interpretation.
+
+---
+
 [Back to Diary Home](README.md)
+
