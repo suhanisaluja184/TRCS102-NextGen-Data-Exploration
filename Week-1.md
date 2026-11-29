@@ -410,4 +410,71 @@ The scatter plot of Attendance vs CGPA made correlation visually clear. The char
 ---
 
 
+
+---
+
+# Weekly Progress Report – Week 1
+
+**Week:** 1  
+**Duration:** 30/06/2026 – 06/07/2026  
+**Focus Area:** Foundations of Data Exploration
+
+## 1. Weekly Objectives
+
+- Understand the fundamentals of Data, Machine Learning and Generative AI.
+- Learn Python data types and basic data structures.
+- Understand Pandas Series and DataFrames.
+- Learn data cleaning techniques for handling missing values, duplicates and outliers.
+- Perform Exploratory Data Analysis (EDA).
+- Understand data visualization, correlation and basic feature engineering.
+
+## 2. Work Completed
+
+During the first week of training, the following topics and practical activities were covered:
+
+- Explored different types of data, data structures and data modalities.
+- Practised Python data types, lists, tuples, dictionaries and sets through 12 practice questions.
+- Learned basic Pandas operations using Series and DataFrames.
+- Practised identifying and handling missing values and duplicate records.
+- Applied mean, median and mode techniques for handling missing data.
+- Learned outlier detection using boxplots and the IQR method.
+- Performed univariate, bivariate and multivariate analysis.
+- Practised grouping, sorting, filtering and correlation analysis.
+- Created new features using conditional statements.
+
+## 3. Practical Work and Resources
+
+- Practised Python programming and data manipulation using Google Colab.
+- Completed hands-on exercises involving Python data structures and Pandas.
+- Explored data cleaning and EDA commands using the student dataset.
+- Referred to trainer-provided Google Colab notebooks for practical implementation.
+
+## 4. Challenges Faced
+
+- Understanding the differences between various Python data structures.
+- Selecting appropriate methods for handling missing values.
+- Interpreting correlation values and understanding relationships between variables.
+- Understanding the differences between univariate, bivariate and multivariate analysis.
+
+## 5. Learning Outcomes
+
+By the end of Week 1, I developed a basic understanding of Python programming and data exploration. I learned how to inspect, clean and analyse datasets using Pandas and understood the importance of EDA before applying machine learning algorithms.
+
+## 6. Weekly Progress Summary
+
+| Parameter | Status |
+|---|---|
+| Python Fundamentals | Completed |
+| Introduction to Pandas | Completed |
+| Data Cleaning | Completed |
+| Exploratory Data Analysis | Completed |
+| Correlation and Feature Engineering | Introduced and Practised |
+| Practical Exercises | Completed as documented |
+
+**Overall Progress:** Successfully covered the foundational concepts of data exploration and Python-based data analysis.
+
+**Next Week's Focus:** Advanced Data Exploration, Feature Engineering, PCA, Handling Imbalanced Data and Anomaly Detection.
+
+---
+
 [Back to Diary Home](README.md)
