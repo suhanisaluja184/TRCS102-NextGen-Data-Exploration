@@ -204,50 +204,46 @@ Building reusable ML pipelines will make my machine learning workflow much clean
 ---
 
 # Day 20 - Final Project Submission: MediVitals AI Pro
- 
+
 **Date:** 27/07/2026 <br>
 **Week:** 4 · Foundational Course <br>
-**Session Focus:** Capstone Project Integration, End-to-End ML Pipeline Deployment, and Final Presentation
- 
+**Session Focus:** Final Project Submission and Presentation
+
 ---
- 
+
 ### Session Summary
-Today marked the culmination of the foundational course with the final submission and presentation of our capstone project, **MediVitals AI Pro**. We integrated all the advanced machine learning techniques learned throughout the course—including data preprocessing, feature selection, hyperparameter tuning, and robust pipeline construction—into a production-ready health monitoring and predictive classification system.
- 
+Today marked the end of the course with the final submission and presentation of my project, **MediVitals AI Pro**. The project applies the techniques learned over the four weeks - data cleaning, feature engineering, classification models, hyperparameter tuning and model interpretation - to a health-risk analysis system built on the NHANES dataset.
+
 ---
- 
+
 ### Topics Covered
- 
-**Capstone Architecture & Problem Formulation**
-- Designed an end-to-end clinical health analytics workflow using patient vitals and demographic attributes to predict early health risk indicators.
-- Structured the repository following standard software engineering practices, separating data ingestion, preprocessing pipelines, model training scripts, and evaluation modules.
- 
-**Pipeline Integration & Data Leakage Prevention**
-- Deployed a comprehensive scikit-learn `Pipeline` combined with `ColumnTransformer` to handle missing value imputation, robust scaling of continuous biomarkers, and categorical encoding without leakage across cross-validation folds.
- 
-**Optimized Modeling & Hyperparameter Tuning**
-- Evaluated multiple classification algorithms including Random Forest, Gradient Boosting, and Support Vector Machines.
-- Applied `RandomizedSearchCV` and `GridSearchCV` to fine-tune critical hyperparameters, significantly boosting cross-validation accuracy and minimizing false negatives for critical health alerts.
- 
-**Model Interpretability & Deployment Readiness**
-- Incorporated feature importance metrics and evaluation reports (Precision, Recall, F1-Score, and ROC-AUC curves) to ensure clinical transparency.
-- Exported the finalized model pipeline using `joblib` for seamless inference integration into a web interface or API service.
- 
+
+**Project Overview**
+- MediVitals AI Pro estimates a health-risk score from routine blood-test values entered manually or read from a scanned lab report using Tesseract OCR.
+- The model was trained on NHANES data (76,955 adult records, 31 columns) with an alive/deceased outcome as the target.
+
+**Modeling and Evaluation**
+- Compared Logistic Regression (ROC-AUC 0.879) with a tuned Random Forest (ROC-AUC 0.899, accuracy 0.845).
+- Used a decision threshold chosen with Youden's J statistic instead of the default 0.5, because the classes are imbalanced (78.1% alive, 21.9% deceased).
+- Trained partial models so a risk score can still be produced when only 4 to 8 tests are available.
+
+**Application and Explanation**
+- Built a Flask web dashboard with HTML, CSS and JavaScript for entering values, uploading reports and viewing the risk score.
+- Matched OCR-extracted test names to the model's biomarkers using fuzzy matching.
+- Used the Gemini API to generate plain-language explanations, with caching of responses.
+- Saved the trained models and thresholds as `.pkl` files so the web app can load them at start-up.
+
 ---
- 
+
 ## Key Learnings
-- Building an end-to-end machine learning project requires rigorous adherence to modular pipelines to ensure that training and inference environments remain identical.
-- Systematic hyperparameter tuning and thoughtful feature selection are essential for moving a baseline model into high-accuracy production territory.
-- Clear model evaluation and interpretability are critical, especially in healthcare domains where trust and explainability drive adoption.
- 
+- A model's accuracy is not enough on imbalanced data; the threshold and metrics such as ROC-AUC matter.
+- Turning a trained model into a usable application needs input validation, error handling and clear explanations of the output.
+- OCR is not always accurate, so extracted values must be checked and shown to the user.
+
 ---
+
 ## Reflection
-Wrapping up the foundational course with **MediVitals AI Pro** brought together every skill learned over the past four weeks—from exploratory data analysis and advanced feature engineering to hyperparameter tuning and automated pipelines. Seeing a complete, production-grade model run seamlessly from raw CSV input to final risk prediction gives me great confidence to tackle complex machine learning problems independently moving forward.
- 
----
- 
-
-
+Finishing MediVitals AI Pro brought together the skills from all four weeks, from EDA and feature engineering to model comparison and tuning. The most useful part was connecting the trained model to a working dashboard, and I want to keep improving the project by testing it on more real lab reports.
 ---
 
 # Weekly Progress Report – Week 4
