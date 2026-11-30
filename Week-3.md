@@ -105,26 +105,44 @@ Comparing three algorithms on the exact same dataset and test case made the diff
 ---
 
 # Day 13 - Minor Project Progress Review
- 
+
 **Date:** 16/07/2026 <br>
 **Week:** 3 · Foundational Course <br>
 **Session Focus:** Project Status Check-in with Mentor
- 
+
 ---
- 
+
 ### Session Summary
 Instead of a new topic, today's session was a **progress review** - the mentor went around the batch checking every student's minor project status, covering a wide range of domains (healthcare prediction, sales forecasting, bug tracking, recommendation systems, fraud/spam detection, and more), and gave feedback or next-step suggestions to each student individually.
- 
+
 ---
- 
-### My Project: SentinelAI - BugTracker SLA Router
-SentinelAI is a bug-tracking tool that predicts whether a bug/ticket will breach its SLA deadline (Yes/No), so teams can flag at-risk tickets early and prioritize accordingly.
- 
+
+### My Project: MediVitals AI Pro
+MediVitals AI Pro is a health-risk analysis tool. The user enters or uploads blood-test values (manually or through a scanned lab report read with OCR), and a model trained on the NHANES dataset estimates an overall health-risk score. The result is shown on a web dashboard with an AI-generated explanation of the findings.
+
 **Mentor's Questions & My Answers:**
-- **Progress so far:** Model training is complete - a Logistic Regression model has been trained on the ticket data.
-- **What's pending:** Building `app.py` to turn the trained model into a working front-end web page, so the SLA-breach prediction is actually usable through an interface rather than just running in a notebook.
-- **Why Logistic Regression:** Because the core task is a binary classification problem (SLA breach: Yes or No) - Logistic Regression is a strong, interpretable baseline for this kind of Yes/No prediction, which fits the earlier Day 11/12 sessions on choosing classification algorithms.
-  
+- **Progress so far:** Presented the project idea and the NHANES dataset to the mentor, and explained the problem I am solving: estimating health risk from routine blood-test values.
+- **What's pending:** Preparing the data, training and comparing the models, and building the web dashboard around the final model.
+- **Why Random Forest (with Logistic Regression as baseline):** The task is a binary classification problem on tabular data (alive vs deceased outcome in NHANES). Logistic Regression is an interpretable baseline, while Random Forest handles non-linear relationships between biomarkers and gives feature importance, which fits the Day 11, 12 and 14 sessions on choosing and comparing classification algorithms.
+
+---
+
+### Next Steps
+- Clean and merge the NHANES data and train the baseline and Random Forest models.
+- Evaluate the models and select the final one.
+- Build the web interface so the prediction can be used outside a notebook.
+
+---
+
+### Key Learnings
+- Choosing the algorithm should follow from the problem type (binary classification on tabular data), not from habit.
+- Explaining my project to the mentor made me clarify its scope and what remains to be done.
+
+---
+
+### Reflection
+The review made it clear how much of the project is still ahead, and that I should apply the techniques from this week, such as classification algorithms and feature importance, directly to my own data.
+
 ---
 
 # Day 14 - Decision Tree & Random Forest
