@@ -244,7 +244,10 @@ Today marked the end of the course with the final submission and presentation of
 
 ## Reflection
 Finishing MediVitals AI Pro brought together the skills from all four weeks, from EDA and feature engineering to model comparison and tuning. The most useful part was connecting the trained model to a working dashboard, and I want to keep improving the project by testing it on more real lab reports.
+
+
 ---
+
 
 # Weekly Progress Report – Week 4
 
